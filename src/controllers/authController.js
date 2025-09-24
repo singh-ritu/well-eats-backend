@@ -11,4 +11,6 @@ const signup = async (req, res) => {
   }
 };
 
-module.exports = { signup };
+const user = (req, res) => {};
+
+module.exports = { signup, user };
